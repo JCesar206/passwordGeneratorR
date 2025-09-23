@@ -134,7 +134,7 @@ export default function PasswordGenerator() {
 				</div>
 
 				<div className="flex flex-col gap-3">
-					<label className="text-sm font-medium  text-semibold">Contraseña Generada</label>
+					<label className="text-sm font-medium text-semibold">Contraseña Generada</label>
 					<div className="flex gap-2">
 						<input type="text" value={password} onChange={(e) => setPassword(e.target.value)}
 						placeholder="Tu contraseña aparecerá aquí."
