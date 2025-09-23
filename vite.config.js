@@ -7,5 +7,5 @@ export default defineConfig({
     react(),
     tailwindcss()
   ],
-  base: '/passwordManager/passwordGeneratorR'
+  base: '/passwordGeneratorR/'
 })
